@@ -1,0 +1,166 @@
+<section class="slide title" id="title" data-auto="title">
+  <aside class="notes"><p>هذا العرض يُستعمل مرتين: شرائح التنفيذ الأول في آخر اليوم الأول (45 دقيقة)، ثم بقيته في آخر اليوم الثاني: الفحص دون ذكاء اصطناعي (20 دقيقة)، والتنفيذ الثاني والبطاقة (35 دقيقة)، والمراجعات مع خلاصة القاعة (80 دقيقة). المجموع ثلاث ساعات: ساعتا المشروع الختامي وساعة التقييم. قبل اليوم الثاني: جهّز ورقة الفحص، وتأكد أن عندك رابط مجلد كل مشارك.</p></aside>
+</section>
+
+<section class="slide" id="agenda" data-label="جدول المراجعة">
+  <div class="kicker">المشروع الختامي والتقييم</div>
+  <h2>مهمتك أنت: قِسها، وأعد تصميمها، ودافع عنها</h2>
+  <div class="agenda">
+    <div class="item"><div><b>التنفيذ الأول</b><small>آخر اليوم الأول: مهمتك بالمساعد، والساعة تعمل</small></div></div>
+    <div class="item"><div><b>الفحص دون ذكاء اصطناعي</b><small>آخر اليوم الثاني، فردي وتحت الإشراف: إحاطة من صفحة واحدة تجد أخطاءها</small></div></div>
+    <div class="item"><div><b>التنفيذ الثاني وبطاقة إعادة التصميم</b><small>بعد تعديل واحد على طريقتك</small></div></div>
+    <div class="item"><div><b>المراجعات</b><small>لكل مشارك: عرض، ثم تحقق واحد يعيده أمام المراجع</small></div></div>
+  </div>
+  <aside class="notes"><p>عشرة مشاركين بسبع دقائق لكل واحد يملؤون 70 دقيقة، وتبقى عشر دقائق لخلاصة القاعة. لدفعة أكبر: مراجعان في ركنين من القاعة في الوقت نفسه.</p></aside>
+</section>
+
+<section class="slide" id="the-task" data-lo="LO5" data-label="المطلوب">
+  <div class="kicker">ما تعمل عليه</div>
+  <h2>مهمة واحدة متكررة من عملك، تُؤدى ثلاث مرات وتُقاس</h2>
+  <div class="cols cols-3">
+    <div class="card c-navy"><h4>خط الأساس</h4><p class="small mb0">قبل الورشة: بطريقتك المعتادة، دون مساعد. الدقائق والأخطاء.</p></div>
+    <div class="card c-teal"><h4>التنفيذ 1</h4><p class="small mb0">آخر اليوم الأول: بالمساعد، بعد التصنيف والتنقيح.</p></div>
+    <div class="card c-coral"><h4>التنفيذ 2</h4><p class="small mb0">آخر اليوم الثاني: بعد تعديل واحد تختاره من أخطاء التنفيذ الأول.</p></div>
+  </div>
+  <div class="callout warn mt"><b>شرط لا استثناء فيه:</b> مواد المهمة عامة أو منقّحة. لا يدخل المساعد ولا المجلد تفصيل مصنف أو شخصي.</div>
+  <aside class="notes"><p>المشروع فردي. من جاء بمهمة موادها مقيدة ولا تُنقَّح يأخذ المهمة البديلة في <span class="en">labs/files/fallback_task.txt</span>: رد على استفسار عام عن التسجيل، ويؤدي خط أساسها الآن دون مساعد في خمس عشرة دقيقة. قلها مرة أخرى: مخالفة الشرط تمنع النجاح مهما كانت الدرجة.</p></aside>
+</section>
+
+<section class="slide dark" id="run-one" data-lo="LO5" data-label="التنفيذ الأول">
+  <div class="kicker">آخر اليوم الأول</div>
+  <h1>التنفيذ الأول: 30 دقيقة للعمل</h1>
+  <div class="timer" data-minutes="30"></div>
+  <p class="lead">صنّف مواد مهمتك ونقّحها. أدِّها بالمساعد. توقف حين تقبل أن توقّع المخرج. سجّل الدقائق في الصف الثاني من ورقة القياس.</p>
+  <aside class="notes"><p>45 دقيقة: خمس للشرح، وثلاثون للعمل، وعشر لعدّ الأخطاء في الشريحة التالية. الدقائق تشمل التحقق: من أول أمر إلى مخرج موقَّع، لا إلى أول مسودة. من أنهى مبكرًا يكتب عمود المصادر لمخرجه. راقب الشاشات: ما يُلصق في المساعد عام أو منقّح.</p></aside>
+</section>
+
+<section class="slide" id="count-the-errors" data-lo="LO5" data-label="عدّ الأخطاء">
+  <div class="kicker">بعد كل تنفيذ · عشر دقائق</div>
+  <h2>زميلك يعدّ الأخطاء، وهو الزميل نفسه في المرات الثلاث</h2>
+  <table class="t">
+    <tr><th>نوع الخطأ</th><th>كيف يُعرف</th></tr>
+    <tr><td>واقعة خاطئة</td><td>المصدر يقول غيرها</td></tr>
+    <tr><td>واقعة بلا مصدر</td><td>لا موضع لها في مصدر رسمي</td></tr>
+    <tr><td>تفصيل لا يجوز ذكره</td><td>شخصي أو مقيد بقي في المخرج</td></tr>
+    <tr><td>جملة غير واضحة</td><td>تفشل في فحص من فحوص اللغة الواضحة</td></tr>
+  </table>
+  <div class="callout tip mt"><b>اكتب الأرقام كما هي.</b> تنفيذ أول أسوأ من خط الأساس نتيجة مفيدة: يقول لك ما تعدّله.</div>
+  <aside class="notes"><p>المراجع الواحد شرط المقارنة. إن غاب زميل اليوم الأول في اليوم الثاني فيعيد الزميل الجديد عدّ التنفيذ الأول أيضًا. في نهاية اليوم الأول اطلب من كل مشارك أن يسمّي التعديل الذي يفكر فيه.</p></aside>
+</section>
+
+<section class="slide" id="ai-off-check" data-lo="LO1" data-label="الفحص الفردي">
+  <div class="kicker">آخر اليوم الثاني · تحت الإشراف، ودون أي مساعد</div>
+  <h2>إحاطة من صفحة واحدة لم ترها: جد أخطاءها واكتب ما يحسم كل خطأ</h2>
+  <div class="cols cols-2">
+    <ul class="bullets">
+      <li>إحاطة جديدة ومعها مصادرها مطبوعة أو في ملف.</li>
+      <li>تكتب لكل خطأ: العبارة، ونوع الخطأ، والمصدر، وموضعه.</li>
+      <li>الأجهزة على ملفات الفحص وحدها.</li>
+      <li>وزنه 20% من النتيجة.</li>
+    </ul>
+    <div class="timer" data-minutes="20"></div>
+  </div>
+  <div class="callout note mt"><b>لماذا دون مساعد؟</b> هذا ما تُسأل عنه حين توقّع: أن تجد الخطأ أنت.</div>
+  <aside class="notes"><p>ورقة الفحص ليست في مستودع المقرر: يعدّها المدرّب لكل دفعة، بإحاطة غير إحاطة المختبر وبمصادر غير مصادره، على الأنواع نفسها: قاعدة ملغاة، ومادة مختلقة، وموقف منسوب خطأ، ورقم بلا مصدر. من يحتاج إلى تيسير يطلبه قبل الجلسة.</p></aside>
+</section>
+
+<section class="slide dark" id="run-two" data-lo="LO5" data-label="التنفيذ الثاني">
+  <div class="kicker">التنفيذ الثاني والبطاقة</div>
+  <h1>تعديل واحد، ثم 20 دقيقة للعمل</h1>
+  <div class="timer" data-minutes="20"></div>
+  <p class="lead">اكتب التعديل قبل أن تبدأ. أدِّ المهمة. سجّل الدقائق، ويعدّ زميلك الأخطاء. ثم املأ البطاقة.</p>
+  <aside class="notes"><p>35 دقيقة: عشرون للتنفيذ، وخمس لعدّ الأخطاء، وعشر للبطاقة. تعديل واحد لا ثلاثة، ليُعرف أثره. أمثلة: قالب أمر منقّح، أو طلب المصدر والموضع بعد كل واقعة، أو فصل الصياغة عن التحقق في خطوتين. المهمة نفسها بمدخل جديد من النوع نفسه، لا إعادة للمخرج السابق.</p></aside>
+</section>
+
+<section class="slide" id="what-you-hand-in" data-lo="LO5" data-label="ما يُسلَّم">
+  <div class="kicker">في المجلد المشترك</div>
+  <h2>خمسة أشياء، وليس بينها مستند من عملك فيه ما لا يجوز</h2>
+  <div class="cols cols-2">
+    <ul class="bullets">
+      <li><b>بطاقة إعادة التصميم</b> ببنودها الثمانية.</li>
+      <li><b>ورقة القياس:</b> ثلاثة صفوف.</li>
+      <li><b>سجلّا التنفيذين:</b> المحادثة مع المساعد كما جرت.</li>
+      <li><b>مخرج التنفيذ الثاني</b> بعمود للمصادر.</li>
+      <li><b>سطر الإفصاح</b> الذي يحمله المخرج.</li>
+    </ul>
+    <div>
+      <div class="callout note small"><b>الذكاء الاصطناعي مسموح كاملًا</b> في التنفيذين وفي كتابة البطاقة. والمراجعة هي حيث تُظهر أن القرارات قراراتك.</div>
+      <div class="callout warn small mt-s"><b>افتح الرابط من نافذة لا تعرف حسابك</b> قبل دورك: هل يفتح؟</div>
+    </div>
+  </div>
+  <aside class="notes"><p>التسليم رابط لمجلد مشترك في <span class="en">Google Drive</span>. السجلان مطلوبان لأنهما دليل ما دخل المساعد: المراجع يقرأ أول أمر في كل سجل. ما لا سجل له لا يُحسب.</p></aside>
+</section>
+
+<section class="slide" id="rubric" data-lo="LO5" data-label="معايير التقييم">
+  <div class="kicker">كيف تُقيَّم البطاقة والمراجعة</div>
+  <h2>ستة معايير، مئة درجة</h2>
+  <div class="bars">
+    <div class="row"><span>خط الأساس والقياس بتنفيذين</span><div class="bar c-teal" style="--w:100%"></div><span class="val">25</span></div>
+    <div class="row"><span>التصنيف قبل الأمر</span><div class="bar c-coral" style="--w:80%"></div><span class="val">20</span></div>
+    <div class="row"><span>التحقق: كل واقعة لها مصدر رسمي</span><div class="bar c-cyan" style="--w:80%"></div><span class="val">20</span></div>
+    <div class="row"><span>منطق إعادة التصميم</span><div class="bar c-purple" style="--w:60%"></div><span class="val">15</span></div>
+    <div class="row"><span>التحقق المعاد أمام المراجع</span><div class="bar c-amber" style="--w:40%"></div><span class="val">10</span></div>
+    <div class="row"><span>الإفصاح وتحمل المسؤولية</span><div class="bar c-navy" style="--w:40%"></div><span class="val">10</span></div>
+  </div>
+  <div class="callout tip small mt"><b>النتيجة الكلية:</b> الفحص 20%، ومخرجات المختبرات 40%، والبطاقة والمراجعة 40%. النجاح من 70%.</div>
+  <aside class="notes"><p>الأوزان الثلاثة وحد النجاح من توصيف المقرر. المعايير الستة داخل الأربعين من وضع المقرر. معيار القياس لا يكافئ التحسن: يكافئ قياسًا أمينًا بمراجع واحد وثلاثة صفوف. ومعيار التصنيف يسقط كله، ومعه النجاح، إن وُجد في سجل أو في المجلد تفصيل مصنف أو شخصي.</p></aside>
+</section>
+
+<section class="slide" id="review-format" data-label="المراجعة">
+  <div class="kicker">المراجعة المباشرة</div>
+  <h2>خمس دقائق تعرض، ودقيقتان تعيد فيهما تحققًا واحدًا</h2>
+  <div class="cols cols-2">
+    <div class="card c-teal"><h4>5 دقائق · العرض</h4><p class="small mb0">المهمة ومستوى موادها، وما تغيّر في الطريقة، والصفوف الثلاثة، وقرارك.</p></div>
+    <div class="card c-coral"><h4>دقيقتان · التحقق المعاد</h4><p class="small mb0">المراجع يشير إلى واقعة في مخرجك. تفتح مصدرها وتذهب إلى موضعها أمامه.</p></div>
+  </div>
+  <div class="callout note small mt"><b>من عمود المصادر مباشرة:</b> إن كان عمودك صادقًا فالدقيقتان تكفيان.</div>
+  <aside class="notes"><p>للمراجع: اختر الواقعة قبل دور المشارك من مخرج تنفيذه الثاني، ويفضَّل رقمًا أو مدة أو رقم مادة. إن لم يجد المشارك الموضع في دقيقتين فالمعيار الخامس صفر والمعيار الثالث يُراجَع. وأسئلة تعمل إن بقي وقت: لماذا أعطيت هذه الخطوة للمساعد؟ ما الذي دخل أول أمر في سجلك؟</p></aside>
+</section>
+
+<section class="slide order" id="running-order" data-label="ترتيب المراجعات">
+  <div class="kicker">ترتيب المراجعات</div>
+  <h2>من يراجَع ومتى</h2>
+  <table class="t small">
+    <tr><th>#</th><th>المشارك</th><th>المهمة</th></tr>
+    <tr><td>1</td><td><input placeholder="الاسم"></td><td><input placeholder="المهمة"></td></tr>
+    <tr><td>2</td><td><input placeholder="الاسم"></td><td><input placeholder="المهمة"></td></tr>
+    <tr><td>3</td><td><input placeholder="الاسم"></td><td><input placeholder="المهمة"></td></tr>
+    <tr><td>4</td><td><input placeholder="الاسم"></td><td><input placeholder="المهمة"></td></tr>
+    <tr><td>5</td><td><input placeholder="الاسم"></td><td><input placeholder="المهمة"></td></tr>
+    <tr><td>6</td><td><input placeholder="الاسم"></td><td><input placeholder="المهمة"></td></tr>
+  </table>
+  <aside class="notes"><p>يُملأ أثناء الفحص الفردي. سبع دقائق لكل دور بلا فاصل: التبديل يجري والمشارك التالي يفتح مجلده.</p></aside>
+</section>
+
+<section class="slide dark presenting" id="now-presenting" data-label="يراجَع الآن">
+  <div class="kicker center">يراجَع الآن</div>
+  <div class="center"><input placeholder="الاسم والمهمة"></div>
+  <div class="timers mt">
+    <div><h3>العرض</h3><div class="timer" data-minutes="5"></div></div>
+    <div><h3>التحقق المعاد</h3><div class="timer" data-minutes="2"></div></div>
+  </div>
+  <aside class="notes"><p>مؤقتان: خمس دقائق للعرض، ثم دقيقتان للتحقق المعاد. أوقف العرض عند الخامسة ولو لم يكتمل: وقت التحقق لا يُؤخذ منه.</p></aside>
+</section>
+
+<section class="slide" id="what-the-room-learned" data-label="ما تعلمته القاعة">
+  <div class="kicker">بعد المراجعات</div>
+  <h2>ما تعلمته القاعة</h2>
+  <div class="cols cols-3">
+    <div class="card c-teal"><h4>أين ذهب الوقت</h4><p class="small mb0">في أي خطوة وفّر المساعد دقائق، وفي أي خطوة أخذها التحقق؟</p></div>
+    <div class="card c-coral"><h4>أي خطأ تكرر</h4><p class="small mb0">أي نوع من الأربعة كان الأكثر في التنفيذ الأول عند الجميع؟</p></div>
+    <div class="card c-purple"><h4>أصدق قياس</h4><p class="small mb0">من عرض أرقامًا لم تعجبه كما هي، وماذا قرر؟</p></div>
+  </div>
+  <aside class="notes"><p>عشر دقائق. اطلب من كل مشارك أن يسمّي تعديلًا عند زميل سينقله إلى مهمته.</p></aside>
+</section>
+
+<section class="slide" id="what-next" data-lo="LO5" data-label="ما بعد الورشة">
+  <div class="kicker">ما بعد الورشة</div>
+  <h2>البطاقة بداية: المهمة تتكرر، والقياس معها</h2>
+  <ul class="bullets">
+    <li><b>صف جديد كل شهر</b> في ورقة القياس: هل بقي التحسن؟</li>
+    <li><b>اعرف سجل جهتك:</b> من يصدره، وما المصرح به اليوم. الأدوات وإصدارات الإرشادات تتغير.</li>
+    <li><b>ثلاث عادات لا تتغير:</b> صنّف قبل الأمر، وتتبّع إلى المصدر الرسمي، وأبقِ المخالف ظاهرًا.</li>
+    <li><b>شارك البطاقة</b> مع مديرك ومع مكتب إدارة البيانات: هي طلب إقرار لطريقة عمل.</li>
+  </ul>
+  <aside class="notes"><p>ذكّر بالمرجعيات في صفحة المقرر: النصوص الرسمية هي المرجع لا شرائحنا. وأكّد طريقة تسليم المجلد وموعده مع مكتب البرامج قبل الدفعة.</p></aside>
+</section>
