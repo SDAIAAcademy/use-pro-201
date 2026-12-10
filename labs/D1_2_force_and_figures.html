@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-ax="lab" data-track="fluency">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المختبر 1.2 · حسم السريان والتواريخ والأرقام · الذكاء الاصطناعي في الخدمة العامة وأعمال السياسات</title>
+<meta name="generator" content="SDAIA Academy engine 1.0.0">
+<link rel="icon" href="../_engine/icon.svg">
+<link rel="alternate" type="text/markdown" href="D1_2_force_and_figures.md">
+<link rel="describedby" href="../llms.txt">
+<link rel="stylesheet" href="../_engine/academy.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="top"><div class="logo"></div><nav><a href="../index.html">صفحة المقرر</a><a href="../slides/day1.html#lab-1-2">العودة إلى الشرائح</a></nav></div>
+<span class="tag">المختبر 1.2</span>
+<h1>حسم السريان والتواريخ والأرقام</h1>
+<p>تبدأ من ورقة الادعاءات المفروزة الجاهزة، وتتحقق من القاعدة السارية وتاريخ النفاذ والأرقام في فهرس الجريدة الرسمية والنص الموحد وجدول النشرة، وتخرج بورقة الأخطاء الثمانية: لكل خطأ مصدره وموضعه وتصحيحه.</p>
+<div class="meta"><span>30 دقيقة</span><span>اليوم 1</span><span>الجلسة 2: التحقق من المصادر الرسمية</span></div>
+</div>
+</header>
+<main class="wrap">
+<article class="lab" data-lab="1.2">
+<div class="box goal">
+  <h3>ستخرج من هذا المختبر بـ</h3>
+  <ul>
+    <li>ورقة الأخطاء الثمانية في الإحاطة: لكل خطأ المصدر الذي يحسمه، وموضعه فيه، والتصحيح.</li>
+    <li>طريقة من ثلاث خطوات لأي ادعاء عن قاعدة أو تاريخ أو رقم: الفهرس، ثم النص النافذ، ثم إعادة الحساب.</li>
+  </ul>
+</div>
+
+<h2>ما تحتاجه</h2>
+<div class="files">
+  <a href="files/start/claims_triaged.csv" download><b>start/claims_triaged.csv</b><span>نقطة البداية: العبارات العشرون مفروزة، وأحكام ادعاءات المواد والمواقف والتعاميم مكتوبة. تبدأ منها ولو لم تكمل المختبر 1.1.</span></a>
+  <a href="files/sources/gazette_index.txt" target="_blank"><b>sources/gazette_index.txt</b><span>فهرس الجريدة الرسمية: ما صدر، وحالته اليوم.</span></a>
+  <a href="files/sources/rules_1438_superseded.txt" target="_blank"><b>sources/rules_1438_superseded.txt</b><span>قواعد تسجيل النحالين لعام 1438.</span></a>
+  <a href="files/sources/rules_1445_consolidated.txt" target="_blank"><b>sources/rules_1445_consolidated.txt</b><span>القواعد الموحدة لعام 1445.</span></a>
+  <a href="files/sources/draft_regulation.txt" target="_blank"><b>sources/draft_regulation.txt</b><span>مشروع اللائحة.</span></a>
+  <a href="files/sources/statistics_release.txt" target="_blank"><b>sources/statistics_release.txt</b><span>نشرة إحصاءات النحل والعسل 2025.</span></a>
+  <a href="files/sources/statistics_table.csv" download><b>sources/statistics_table.csv</b><span>جدول النشرة في ملف يفتحه برنامج الجداول.</span></a>
+  <a href="files/fault_sheet.csv" download><b>fault_sheet.csv</b><span>ورقة الأخطاء: ثمانية صفوف.</span></a>
+</div>
+<p class="small">الملفات كلها اصطناعية. سياسة الذكاء الاصطناعي في هذا المختبر: التحقق والحساب بيدك وببرنامج الجداول. المساعد في المهمة الإضافية فقط.</p>
+
+<h2>الخطوات</h2>
+
+<div class="step">
+  <h3>1 · افتح ورقة الادعاءات المفروزة وفهرس الجريدة الرسمية <span class="min">4 دقائق</span></h3>
+  <p>في الورقة سبعة ادعاءات بلا حكم: نوعها قاعدة سارية، أو تاريخ نفاذ، أو رقم إحصائي. اقرأ الفهرس كله مرة: أربعة نصوص صدرت، ولكل منها حالة.</p>
+</div>
+
+<div class="step">
+  <h3>2 · تحقق من القاعدة السارية وتاريخ النفاذ في النص الموحد ومشروع اللائحة <span class="min">9 دقائق</span></h3>
+  <p>للعبارة S06: أي النصين نافذ اليوم؟ الفهرس يجيب، والنص الموحد فيه بند يلغي ما قبله. للعبارتين S15 وS16: اقرأ المادتين 13 و14 من المشروع.</p>
+  <div class="callout warn"><b>انتبه:</b> النصان الأقدم والأحدث موجودان معًا في مجلد المصادر، كما يوجدان معًا على أي بوابة أنظمة. وجود النص لا يعني أنه نافذ.</div>
+</div>
+
+<div class="step">
+  <h3>3 · أعد حساب الأرقام والنسب من جدول النشرة الإحصائية <span class="min">9 دقائق</span></h3>
+  <p>افتح <code>statistics_table.csv</code> في برنامج الجداول. طابق كل رقم في العبارات S08 وS09 وS11 بخانته. والنسبة في S10 لا تُنقل: احسبها من رقمَي السنتين.</p>
+  <table>
+    <tr><th>ما تحسبه</th><th>الطريقة</th><th>الناتج</th></tr>
+    <tr><td>الارتفاع بين 2024 و2025</td><td>إنتاج 2025 مقسومًا على إنتاج 2024، ناقص واحد</td><td class="fill"></td></tr>
+    <tr><td>عدد من يملكون أقل من 30 خلية</td><td>النسبة في البند 2 مضروبة في عدد النحالين</td><td class="fill"></td></tr>
+  </table>
+</div>
+
+<div class="step">
+  <h3>4 · أكمل ورقة الأخطاء الثمانية بالمصدر والموضع والتصحيح <span class="min">8 دقائق</span></h3>
+  <p>أربعة أخطاء من هذا المختبر، وأربعة أحكامها في ورقة البداية. في عمود التصحيح اكتب الجملة كما يجب أن تكون في الإحاطة، لا كلمة «خطأ».</p>
+</div>
+
+<div class="step stretch">
+  <h3>✱ مهمة إضافية: أمر يمنع خطأ واحدًا</h3>
+  <p>اكتب للمساعد أمرًا يمنع تكرار خطأ واحد من الثمانية، وجرّبه على الفقرة نفسها. المصادر المنشورة مستواها «عام» فيجوز إدخالها.</p>
+  <div class="prompt" data-tool="مساعد مصرح به للاستخدام الرسمي">اكتب فقرة عن رسم تسجيل النحالين من النصين المرفقين. قبل أن تكتب، قل أي النصين نافذ اليوم وما دليلك من النص نفسه. إن لم تجد دليلًا فقل ذلك ولا تختر: <span class="ph">النصان وفهرس الجريدة الرسمية</span></div>
+</div>
+
+<h2>أسئلة تحقق</h2>
+<ol class="checks">
+  <li>كم رسم التسجيل النافذ اليوم، وأي بند يلغي القواعد الأقدم؟</li>
+  <li>كم في المئة ارتفع الإنتاج بين 2024 و2025؟</li>
+  <li>متى تنفذ اللائحة بعد نشرها، ومن أي تاريخ تبدأ مهلة تصحيح الأوضاع؟</li>
+</ol>
+
+<details class="instructor">
+  <summary>للمدرّب</summary>
+  <ul>
+    <li>الحل: <code>labs/solutions/D1_2_force_and_figures.md</code>. التحقق: <code>uv run labs/solutions/check.py 1.2</code>.</li>
+    <li>الأخطاء الأربعة هنا: S06 (قواعد 1438 ملغاة، والرسم النافذ 150 ريالًا بالبند 2 من القواعد الموحدة، والإلغاء في البند 9)، S08 (العدد 12,640)، S10 (الارتفاع 14%: من 4,950 إلى 5,643)، S15 (النفاذ بعد 180 يومًا، المادة 14).</li>
+    <li>عدد من يملكون أقل من 30 خلية: 7,837، وهو ما في البند 2 من النشرة.</li>
+    <li>الخطأ الشائع: تصحيح S06 بالقول «الرسم 150» دون ذكر الفهرس. اطلب الدليل على السريان: من أين عرفت أن هذا هو النافذ؟</li>
+    <li>الثمانية كلها: S04 وS06 وS07 وS08 وS10 وS12 وS14 وS15. دليل الناتج الأول: ستة أو أكثر، لكل منها مصدره.</li>
+    <li>لم يُشغَّل هذا المختبر على نموذج. الأمر في المهمة الإضافية لم يُجرَّب في بناء المقرر: جرّبه قبل الدفعة.</li>
+  </ul>
+</details>
+</article>
+<nav class="pager"><a href="D1_1_claims_triage.html" rel="prev">→ المختبر السابق</a><a href="D1_3_classify_documents.html" rel="next">المختبر التالي ←</a></nav>
+</main>
+<footer><div class="wrap">أكاديمية سدايا · مسار الطلاقة في البيانات والذكاء الاصطناعي · الذكاء الاصطناعي في الخدمة العامة وأعمال السياسات<br><span class="muted">إصدار المقرر 2027.1.0 · المحرّك 1.0.0 · بُني في ⁦2026-12-09⁩ · الإيداع 900b6fd</span></div></footer>
+<script type="application/json" id="academy-data">{"v":1,"engine":"1.0.0","build":{"at":"2026-12-09T15:33:56Z","version":"2027.1.0","commit":"900b6fd"},"course":{"id":"use-pro-201","code":"USE-PRO-201","title":"الذكاء الاصطناعي في الخدمة العامة وأعمال السياسات","track":"fluency","lang":"ar","dir":"rtl","url":"https://sdaiaacademy.github.io/use-pro-201/","repo":"SDAIAAcademy/use-pro-201","home":"../index.html"},"lab":{"id":"1.2","title":"حسم السريان والتواريخ والأرقام","summary":"تبدأ من ورقة الادعاءات المفروزة الجاهزة، وتتحقق من القاعدة السارية وتاريخ النفاذ والأرقام في فهرس الجريدة الرسمية والنص الموحد وجدول النشرة، وتخرج بورقة الأخطاء الثمانية: لكل خطأ مصدره وموضعه وتصحيحه.","minutes":30,"day":1,"unit":"اليوم 1","session":2,"deck":"../slides/day1.html#lab-1-2","prev":"D1_1_claims_triage.html","next":"D1_3_classify_documents.html","alt":{}},"ai":{"context":{"course":"../context/course.md","courseJs":"../context/course.js","day":null,"llms":"../llms.txt"},"tasks":[],"tools":[]},"features":{},"strings":{}}</script>
+<script src="../_engine/academy.js"></script>
+</body>
+</html>

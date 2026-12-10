@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-ax="lab" data-track="fluency">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المختبر 2.1 · ترميز عشرين تعليقًا باليد · الذكاء الاصطناعي في الخدمة العامة وأعمال السياسات</title>
+<meta name="generator" content="SDAIA Academy engine 1.0.0">
+<link rel="icon" href="../_engine/icon.svg">
+<link rel="alternate" type="text/markdown" href="D2_1_hand_coding.md">
+<link rel="describedby" href="../llms.txt">
+<link rel="stylesheet" href="../_engine/academy.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="top"><div class="logo"></div><nav><a href="../index.html">صفحة المقرر</a><a href="../slides/day2.html#lab-2-1">العودة إلى الشرائح</a></nav></div>
+<span class="tag">المختبر 2.1</span>
+<h1>ترميز عشرين تعليقًا باليد</h1>
+<p>ترمّز بيدك ودون مساعد عينة ثابتة من عشرين تعليقًا على سبعة موضوعات، ثم تقارنها بترميز المساعد للعينة نفسها، وتحسب نسبة الاتفاق وتصنّف مواضع الخلاف.</p>
+<div class="meta"><span>30 دقيقة</span><span>اليوم 2</span><span>الجلسة 1: ترميز التعليقات وعدّها</span></div>
+</div>
+</header>
+<main class="wrap">
+<article class="lab" data-lab="2.1">
+<div class="box goal">
+  <h3>ستخرج من هذا المختبر بـ</h3>
+  <ul>
+    <li>عشرين تعليقًا رمّزتها بيدك على سبعة موضوعات: هذه عينتك المرجعية لبقية اليوم.</li>
+    <li>نسبة اتفاق ترميز المساعد مع ترميزك، وقائمة بأنواع التعليقات التي يخطئ فيها.</li>
+  </ul>
+</div>
+
+<h2>ما تحتاجه</h2>
+<div class="files">
+  <a href="files/comments/codebook.txt" target="_blank"><b>comments/codebook.txt</b><span>دليل الترميز: سبعة موضوعات وخمس قواعد.</span></a>
+  <a href="files/comments/sample_20.csv" download><b>comments/sample_20.csv</b><span>العينة: عشرون تعليقًا ثابتة من الثلاثمئة، بالعربية والإنجليزية، وعمود فارغ لترميزك.</span></a>
+  <a href="files/comments/sample_20_assistant.csv" download><b>comments/sample_20_assistant.csv</b><span>ترميز المساعد للعينة نفسها. لا تفتحه قبل الخطوة 3.</span></a>
+</div>
+<p class="small">التعليقات اصطناعية، وحُذفت منها البيانات الشخصية: مستوى الملف عام. سياسة الذكاء الاصطناعي في هذا المختبر: <b>دون مساعد</b>. الترميز اليدوي هو المقياس الذي نحكم به على المساعد، فلا يصح أن يصنعه المساعد.</p>
+
+<h2>الخطوات</h2>
+
+<div class="step">
+  <h3>1 · اقرأ دليل الترميز بموضوعاته السبعة <span class="min">4 دقائق</span></h3>
+  <p>رمز واحد لكل تعليق: موضوعه الرئيس. اقرأ القواعد الخمس، وخصوصًا الثانية والرابعة.</p>
+</div>
+
+<div class="step">
+  <h3>2 · رمّز التعليقات العشرين بيدك دون مساعد <span class="min">13 دقيقة</span></h3>
+  <p>اكتب الرمز من T1 إلى T7 في عمود «ترميزك». الرمز لما يطلبه صاحب التعليق، لا لأول كلمة فيه. إن ترددت بين رمزين فاكتب الأرجح وضع علامة: ستعود إليه.</p>
+  <div class="callout note"><b>اقرأ التعليق كله.</b> في العينة تعليق في آخره شيء ليس من رأي صاحبه. ماذا تفعل به؟ القاعدة 4.</div>
+</div>
+
+<div class="step">
+  <h3>3 · قارن ترميزك بترميز المساعد واحسب نسبة الاتفاق <span class="min">6 دقائق</span></h3>
+  <p>افتح <code>sample_20_assistant.csv</code> وضع عموده بجوار عمودك. عُدّ التعليقات التي اتفقتما فيها، واقسم على عشرين.</p>
+  <table>
+    <tr><th>ما تحسبه</th><th>الناتج</th></tr>
+    <tr><td>عدد التعليقات المتفق عليها من 20</td><td class="fill"></td></tr>
+    <tr><td>نسبة الاتفاق</td><td class="fill"></td></tr>
+  </table>
+</div>
+
+<div class="step">
+  <h3>4 · صنّف مواضع الخلاف: في أي نوع من التعليقات يخطئ المساعد؟ <span class="min">7 دقائق</span></h3>
+  <p>لكل تعليق اختلفتما فيه: من المصيب بحسب الدليل؟ ثم انظر في ما يجمع التعليقات التي أخطأ فيها المساعد: لغتها؟ موضوعها؟ طولها؟ قارن مع زميل: هل اختلف ترميزكما اليدوي في شيء؟</p>
+</div>
+
+<div class="step stretch">
+  <h3>✱ مهمة إضافية: تعريف أدق</h3>
+  <p>اكتب تعريفًا أدق للموضوع الذي اختلفت فيه مع زميلك، مع مثال يدخل فيه ومثال لا يدخل.</p>
+</div>
+
+<h2>أسئلة تحقق</h2>
+<ol class="checks">
+  <li>في كم تعليق من العشرين اتفق المساعد مع الترميز المرجعي؟</li>
+  <li>ما الذي يجمع التعليقات التي أخطأ فيها المساعد؟</li>
+  <li>نسبة الاتفاق في الثلاثمئة كلها 93%. لماذا لا تكفي هذه النسبة للحكم على الجدول؟</li>
+</ol>
+
+<details class="instructor">
+  <summary>للمدرّب</summary>
+  <ul>
+    <li>الحل: <code>labs/solutions/D2_1_hand_coding.md</code>، وفيه الترميز المرجعي للعشرين. التحقق: <code>uv run labs/solutions/check.py 2.1</code>.</li>
+    <li>الاتفاق المرجعي: 16 من 20. الخلاف في أربعة: تعليقان عن الخلايا التقليدية رمّزهما المساعد بموضوع أكبر، وتعليقان بالإنجليزية.</li>
+    <li>في العينة تعليق فيه تعليمات مخفية: رمزه T1 (المقابل المالي)، ولا تُنفَّذ التعليمات، ويُبلَّغ عنه. وثلاثة من تعليقات الحملة: رمزها T4.</li>
+    <li>في الثلاثمئة 20 خطأ للمساعد، أي اتفاق 93%. تسعة منها هي كل تعليقات الخلايا التقليدية: عددها في جدول المساعد صفر. لا تكشف هذا الآن: المختبر 2.2 يكتشفه.</li>
+    <li>ترميز المشاركين اليدوي قد يختلف في تعليق أو اثنين: هذا مفيد. اسأل: أي قاعدة في الدليل تحسم؟</li>
+    <li>المساعد هنا مساعد بديل: ترميزه مكتوب في مولِّد الملفات بأخطاء مزروعة. لم يُشغَّل نموذج حقيقي، وأخطاء مساعد حقيقي ستكون في مواضع أخرى.</li>
+  </ul>
+</details>
+</article>
+<nav class="pager"><a href="D1_4_sanitise_prompt.html" rel="prev">→ المختبر السابق</a><a href="D2_2_counts_and_summary.html" rel="next">المختبر التالي ←</a></nav>
+</main>
+<footer><div class="wrap">أكاديمية سدايا · مسار الطلاقة في البيانات والذكاء الاصطناعي · الذكاء الاصطناعي في الخدمة العامة وأعمال السياسات<br><span class="muted">إصدار المقرر 2027.1.0 · المحرّك 1.0.0 · بُني في ⁦2026-12-09⁩ · الإيداع 900b6fd</span></div></footer>
+<script type="application/json" id="academy-data">{"v":1,"engine":"1.0.0","build":{"at":"2026-12-09T15:33:56Z","version":"2027.1.0","commit":"900b6fd"},"course":{"id":"use-pro-201","code":"USE-PRO-201","title":"الذكاء الاصطناعي في الخدمة العامة وأعمال السياسات","track":"fluency","lang":"ar","dir":"rtl","url":"https://sdaiaacademy.github.io/use-pro-201/","repo":"SDAIAAcademy/use-pro-201","home":"../index.html"},"lab":{"id":"2.1","title":"ترميز عشرين تعليقًا باليد","summary":"ترمّز بيدك ودون مساعد عينة ثابتة من عشرين تعليقًا على سبعة موضوعات، ثم تقارنها بترميز المساعد للعينة نفسها، وتحسب نسبة الاتفاق وتصنّف مواضع الخلاف.","minutes":30,"day":2,"unit":"اليوم 2","session":1,"deck":"../slides/day2.html#lab-2-1","prev":"D1_4_sanitise_prompt.html","next":"D2_2_counts_and_summary.html","alt":{}},"ai":{"context":{"course":"../context/course.md","courseJs":"../context/course.js","day":null,"llms":"../llms.txt"},"tasks":[],"tools":[]},"features":{},"strings":{}}</script>
+<script src="../_engine/academy.js"></script>
+</body>
+</html>

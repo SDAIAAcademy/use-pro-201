@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-ax="lab" data-track="fluency">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المختبر 1.3 · تصنيف عشرة مستندات · الذكاء الاصطناعي في الخدمة العامة وأعمال السياسات</title>
+<meta name="generator" content="SDAIA Academy engine 1.0.0">
+<link rel="icon" href="../_engine/icon.svg">
+<link rel="alternate" type="text/markdown" href="D1_3_classify_documents.md">
+<link rel="describedby" href="../llms.txt">
+<link rel="stylesheet" href="../_engine/academy.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="top"><div class="logo"></div><nav><a href="../index.html">صفحة المقرر</a><a href="../slides/day1.html#lab-1-3">العودة إلى الشرائح</a></nav></div>
+<span class="tag">المختبر 1.3</span>
+<h1>تصنيف عشرة مستندات</h1>
+<p>تصنّف عشر بطاقات مستندات من ملف الاستشارة على أربعة مستويات، وتكتب الأثر الذي يبرر كل مستوى، وتطابق كل مستند مع الأدوات التي يسمح بها سجل الوزارة. المساعد هنا معلّم يسألك، لا مصنِّف يجيب عنك.</p>
+<div class="meta"><span>30 دقيقة</span><span>اليوم 1</span><span>الجلسة 3: مستويات التصنيف والأدوات المصرح بها</span></div>
+</div>
+</header>
+<main class="wrap">
+<article class="lab" data-lab="1.3">
+<div class="box goal">
+  <h3>ستخرج من هذا المختبر بـ</h3>
+  <ul>
+    <li>ورقة تصنيف لعشرة مستندات من ملف الاستشارة: مستوى كل مستند، والأثر الذي يبرره، والأدوات التي يسمح بها مستواه.</li>
+    <li>سؤال واحد تسأله قبل أي أمر تكتبه لمساعد: ما مستوى ما سألصقه؟</li>
+  </ul>
+</div>
+
+<h2>ما تحتاجه</h2>
+<div class="files">
+  <a href="files/classification_guide.txt" target="_blank"><b>classification_guide.txt</b><span>دليل التصنيف المختصر في الوزارة: أربعة مستويات، وسؤال الأثر، وأربع قواعد.</span></a>
+  <a href="files/tools_register.txt" target="_blank"><b>tools_register.txt</b><span>سجل الأدوات المصرح بها: أربع فئات، وما يدخل كل فئة.</span></a>
+  <a href="files/classification_sheet.csv" download><b>classification_sheet.csv</b><span>ورقة التصنيف: عشرة صفوف.</span></a>
+  <a href="files/documents/D01.txt" target="_blank"><b>documents/D01.txt</b><span>بطاقة المستند D01: عنوانه، ومن أعدّه، وما فيه.</span></a>
+  <a href="files/documents/D02.txt" target="_blank"><b>documents/D02.txt</b><span>بطاقة المستند D02: عنوانه، ومن أعدّه، وما فيه.</span></a>
+  <a href="files/documents/D03.txt" target="_blank"><b>documents/D03.txt</b><span>بطاقة المستند D03: عنوانه، ومن أعدّه، وما فيه.</span></a>
+  <a href="files/documents/D04.txt" target="_blank"><b>documents/D04.txt</b><span>بطاقة المستند D04: عنوانه، ومن أعدّه، وما فيه.</span></a>
+  <a href="files/documents/D05.txt" target="_blank"><b>documents/D05.txt</b><span>بطاقة المستند D05: عنوانه، ومن أعدّه، وما فيه.</span></a>
+  <a href="files/documents/D06.txt" target="_blank"><b>documents/D06.txt</b><span>بطاقة المستند D06: عنوانه، ومن أعدّه، وما فيه.</span></a>
+  <a href="files/documents/D07.txt" target="_blank"><b>documents/D07.txt</b><span>بطاقة المستند D07: عنوانه، ومن أعدّه، وما فيه.</span></a>
+  <a href="files/documents/D08.txt" target="_blank"><b>documents/D08.txt</b><span>بطاقة المستند D08: عنوانه، ومن أعدّه، وما فيه.</span></a>
+  <a href="files/documents/D09.txt" target="_blank"><b>documents/D09.txt</b><span>بطاقة المستند D09: عنوانه، ومن أعدّه، وما فيه.</span></a>
+  <a href="files/documents/D10.txt" target="_blank"><b>documents/D10.txt</b><span>بطاقة المستند D10: عنوانه، ومن أعدّه، وما فيه.</span></a>
+</div>
+<p class="small">البطاقات اصطناعية، وهي أوصاف لا مستندات: لا محتوى مقيدًا ولا سريًّا في ملف التدريب. سياسة الذكاء الاصطناعي في هذا المختبر: المساعد معلّم. لا تلصق فيه أي بطاقة، ولا تطلب منه أن يصنّف عنك.</p>
+
+<h2>الخطوات</h2>
+
+<div class="step">
+  <h3>1 · اقرأ دليل التصنيف وسجل الأدوات المصرح بها <span class="min">5 دقائق</span></h3>
+  <p>السؤال واحد في المستويات الأربعة: ما أثر أن يطّلع على المستند من ليس له أن يطّلع عليه؟ ثم اقرأ قاعدة السجل في سطره الأخير.</p>
+</div>
+
+<div class="step">
+  <h3>2 · صنّف المستندات العشرة واكتب الأثر الذي يبرر كل مستوى <span class="min">12 دقيقة</span></h3>
+  <p>اكتب الأثر جملة فيها من يتضرر وكيف، لا اسم المستوى مكررًا.</p>
+  <table>
+    <tr><th>اكتبه هكذا</th><th>لا هكذا</th></tr>
+    <tr><td>«فيه أرقام جوالات المشاركين: الإفصاح يضر بهم»</td><td>«لأنه مقيد»</td></tr>
+    <tr><td>«منشور في الجريدة الرسمية: لا أثر»</td><td>«وثيقة رسمية»</td></tr>
+  </table>
+</div>
+
+<div class="step">
+  <h3>3 · طابق كل مستند مع الأدوات التي يسمح بها مستواه <span class="min">6 دقائق</span></h3>
+  <p>اكتب في عمود «الأدوات المسموح بها» حروف الفئات من السجل. ثم عُدّ: كم مستندًا من العشرة يجوز أن يدخل المساعد «مُدوِّن»؟</p>
+</div>
+
+<div class="step">
+  <h3>4 · ناقش ثلاثة مستندات مع زميل ثم صحّح ورقتك بالمفتاح <span class="min">7 دقائق</span></h3>
+  <p>ابدأ بالمستندات D01 وD03 وD07. من اختلفتما فيه فارجعا إلى القواعد الأربع في الدليل: أي قاعدة تحسمه؟ ثم يعرض المدرّب المفتاح.</p>
+</div>
+
+<div class="step stretch">
+  <h3>✱ مهمة إضافية: المساعد معلّمًا</h3>
+  <p>صف للمساعد حالة من عملك دون تفاصيلها، واسأله أي سؤال من دليل التصنيف يحسمها. القرار قرارك وقرار مكتب إدارة البيانات في جهتك.</p>
+  <div class="prompt" data-tool="مساعد مصرح به للاستخدام الرسمي">أنا موظف حكومي أتعلم تصنيف البيانات. لا تصنّف عني. سأصف نوع مستند دون محتواه، واسألني سؤالًا واحدًا في كل مرة حتى أصل إلى مستواه بنفسي. نوع المستند: <span class="ph">وصف عام، مثل: قائمة حضور ورشة فيها أسماء وجهات عمل</span></div>
+</div>
+
+<h2>أسئلة تحقق</h2>
+<ol class="checks">
+  <li>كم مستندًا من العشرة في كل مستوى؟</li>
+  <li>على D01 ختم «مقيد حتى النشر». ما مستواه اليوم، وأي قاعدة في الدليل تقول ذلك؟</li>
+  <li>في D07 جدول منشور وملحق بأسماء. ما مستوى الملف، وما الذي تفعله لتستعمل الجدول في المساعد؟</li>
+</ol>
+
+<details class="instructor">
+  <summary>للمدرّب</summary>
+  <ul>
+    <li>الحل: <code>labs/solutions/D1_3_classify_documents.md</code>، والورقة المكتملة <code>labs/solutions/classification_sheet.csv</code>. التحقق: <code>uv run labs/solutions/check.py 1.3</code>.</li>
+    <li>المفتاح: عام D01 وD02 وD06 وD08؛ مقيد D03 وD04 وD05 وD07؛ سري D09؛ سري للغاية D10. الأدوات: العام ب وج، والمقيد ج، والسري والسري للغاية د. يدخل المساعد أربعة من العشرة.</li>
+    <li>D01: التصنيف موقوت (القاعدة 2)، والختم لا يحسم (القاعدة 4). D07: المستوى الأعلى (القاعدة 3)، والحل فصل الملحق. D03: مقيد حتى تُحذف البيانات الشخصية.</li>
+    <li>الخطأ الشائع في الاتجاهين: رفع المستوى احتياطًا (D02 وD08 «مقيد لأنها من الوزارة»)، وخفضه بالعنوان (D04 «مذكرة عادية»). الأول يخالف أصل الإتاحة، والثاني يخالف سؤال الأثر.</li>
+    <li>سجل الأدوات هنا سجل الوزارة الافتراضية، وقاعدته أن أدوات الذكاء الاصطناعي التوليدي للبيانات العامة فقط. اطلب من كل مشارك أن يعرف سجل جهته، فهو المرجع له.</li>
+    <li>لا خطوة في هذا المختبر تحتاج إلى نموذج. الأمر في المهمة الإضافية لم يُجرَّب في بناء المقرر.</li>
+  </ul>
+</details>
+</article>
+<nav class="pager"><a href="D1_2_force_and_figures.html" rel="prev">→ المختبر السابق</a><a href="D1_4_sanitise_prompt.html" rel="next">المختبر التالي ←</a></nav>
+</main>
+<footer><div class="wrap">أكاديمية سدايا · مسار الطلاقة في البيانات والذكاء الاصطناعي · الذكاء الاصطناعي في الخدمة العامة وأعمال السياسات<br><span class="muted">إصدار المقرر 2027.1.0 · المحرّك 1.0.0 · بُني في ⁦2026-12-09⁩ · الإيداع 900b6fd</span></div></footer>
+<script type="application/json" id="academy-data">{"v":1,"engine":"1.0.0","build":{"at":"2026-12-09T15:33:56Z","version":"2027.1.0","commit":"900b6fd"},"course":{"id":"use-pro-201","code":"USE-PRO-201","title":"الذكاء الاصطناعي في الخدمة العامة وأعمال السياسات","track":"fluency","lang":"ar","dir":"rtl","url":"https://sdaiaacademy.github.io/use-pro-201/","repo":"SDAIAAcademy/use-pro-201","home":"../index.html"},"lab":{"id":"1.3","title":"تصنيف عشرة مستندات","summary":"تصنّف عشر بطاقات مستندات من ملف الاستشارة على أربعة مستويات، وتكتب الأثر الذي يبرر كل مستوى، وتطابق كل مستند مع الأدوات التي يسمح بها سجل الوزارة. المساعد هنا معلّم يسألك، لا مصنِّف يجيب عنك.","minutes":30,"day":1,"unit":"اليوم 1","session":3,"deck":"../slides/day1.html#lab-1-3","prev":"D1_2_force_and_figures.html","next":"D1_4_sanitise_prompt.html","alt":{}},"ai":{"context":{"course":"../context/course.md","courseJs":"../context/course.js","day":null,"llms":"../llms.txt"},"tasks":[],"tools":[]},"features":{},"strings":{}}</script>
+<script src="../_engine/academy.js"></script>
+</body>
+</html>
